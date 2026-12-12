@@ -1,1 +1,1 @@
-Repository pengumpulan tugas sesi 2, 3, dan 4
+const tugas = "tugas sesi 5"
